@@ -1,0 +1,7 @@
+# print the sum of all odd numbers in the range [1,A].
+
+A = int(input("Enter A: "))
+total = 0
+for i in range(1, A + 1, 2):
+    total += i
+print("Sum of odd numbers =", total)
